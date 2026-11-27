@@ -1,0 +1,167 @@
+/* Tambahan styling untuk Cover & Konten Kloning Nika */
+.nika-app {
+  position: relative;
+  min-height: 100vh;
+  background: #21130d;
+}
+
+.nika-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(35,20,12,0.95), rgba(15,8,4,0.98)), url("/media/templates/catalog/gunungan-grace/58b4173e-6868-4986-a02c-4b118cffe3b1.jpg") center/cover;
+  padding: 24px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.nika-cover__grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.15;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.nika-cover__card {
+  position: relative;
+  z-index: 2;
+  max-width: 440px;
+  width: 100%;
+  background: rgba(30, 18, 10, 0.88);
+  border: 1px solid rgba(176, 138, 78, 0.5);
+  border-radius: 20px;
+  padding: 40px 28px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+  backdrop-filter: blur(12px);
+}
+
+.nika-cover__gunungan {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d4af37;
+  animation: float 4s ease-in-out infinite;
+}
+
+.nika-cover__eyebrow {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.nika-cover__names {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  color: #f7e8c8;
+  margin: 0 0 12px;
+  font-weight: 400;
+}
+
+.nika-cover__names span {
+  color: #d4af37;
+  font-style: italic;
+  margin: 0 8px;
+}
+
+.nika-cover__to {
+  font-size: 13px;
+  color: #d8c09c;
+  margin-bottom: 6px;
+}
+
+.nika-cover__guest {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  color: #f7e8c8;
+  padding: 10px 16px;
+  background: rgba(176, 138, 78, 0.15);
+  border: 1px solid rgba(176, 138, 78, 0.3);
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.nika-cover__button {
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #d7a95c, #b08a4e);
+  color: #21130d;
+  font-weight: 700;
+  border: 0;
+  border-radius: 99px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(176, 138, 78, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nika-cover__button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(176, 138, 78, 0.6);
+}
+
+.nika-cover__hint {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: #bca17b;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+
+.nika-music {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  background: rgba(35, 20, 12, 0.9);
+  border: 1px solid rgba(176, 138, 78, 0.4);
+  color: #f7e8c8;
+  padding: 10px 16px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.nika-music__icon {
+  width: 16px;
+  height: 16px;
+  color: #d4af37;
+}
+
+.nika-content {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.nika-content.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

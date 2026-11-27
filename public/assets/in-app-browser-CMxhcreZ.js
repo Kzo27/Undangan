@@ -1,0 +1,1 @@
+import{r as e}from"./components-B1j-1Scd.js";const r=/(Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|BytedanceWebview|musical_ly|TikTok|Snapchat|Twitter|Pinterest)/i;function s(t){return r.test(t||"")}function a(){const[t,n]=e.useState(!1);return e.useEffect(()=>{n(s(window.navigator.userAgent))},[]),t}export{s as i,a as u};

@@ -1,0 +1,2 @@
+const n=/[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/g,a=/[\s\d\p{P}\p{S}]/gu;function s(e){const r=e.replace(a,"");return r?(e.match(n)||[]).length/r.length>.5:!1}function l(e){return String(e||"").replace(/\r\n?/g,`
+`).split(/\n[ \t]*\n/).map(r=>r.replace(/[ \t]*\n[ \t]*/g," ").trim()).filter(Boolean).map(r=>({text:r,arabic:s(r)}))}function c(e,r,t){return e==="editor"?!0:String((r==null?void 0:r.quote_text)||"").trim()?e==="published"?(t==null?void 0:t.is_quote_enabled)!==!1:!0:!1}export{c as a,l as s};

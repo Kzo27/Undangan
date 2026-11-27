@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Nika Logo - Colored</title>
+  <defs>
+    <clipPath id="bg-clip">
+      <rect x="32" y="32" width="448" height="448" rx="96" />
+    </clipPath>
+  </defs>
+  <!-- Background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#e61e50"/>
+  
+  <!-- Content Group -->
+  <g fill="#ffffff">
+    <!-- Central Shape -->
+    <path d="M 312 80 L 312 376 A 56 56 0 0 1 256 432 L 200 432 L 200 136 A 56 56 0 0 1 256 80 Z" />
+    
+    <!-- Top-Right Circle -->
+    <circle cx="384" cy="128" r="48" />
+    
+    <!-- Bottom-Left Circle -->
+    <circle cx="128" cy="384" r="48" />
+  </g>
+</svg>
